@@ -14,8 +14,6 @@
     --accent2: #3a7d44;
     --border: #e0d8c8;
     --tag-bg: #f0e8d5;
-    --warn: #c0392b;
-    --info: #2471a3;
     --shadow: 0 2px 12px rgba(0,0,0,0.06);
     --radius: 12px;
   }
@@ -33,7 +31,7 @@
     background: linear-gradient(160deg, #1a3a2a 0%, #2d5a3f 30%, #3a7d44 60%, #5a9a5a 100%);
     color: #fff;
     text-align: center;
-    padding: 80px 20px 60px;
+    padding: 70px 20px 50px;
     position: relative;
     overflow: hidden;
   }
@@ -46,12 +44,12 @@
                 radial-gradient(ellipse at 70% 30%, rgba(255,255,255,0.05) 0%, transparent 50%);
     pointer-events: none;
   }
-  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; position: relative; letter-spacing: 2px; }
-  .hero .sub { font-size: 1.15rem; opacity: .85; margin-top: 12px; position: relative; }
-  .hero .stats { display: flex; justify-content: center; gap: 40px; margin-top: 32px; flex-wrap: wrap; position: relative; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; position: relative; letter-spacing: 2px; }
+  .hero .sub { font-size: 1.1rem; opacity: .85; margin-top: 10px; position: relative; }
+  .hero .stats { display: flex; justify-content: center; gap: 40px; margin-top: 28px; flex-wrap: wrap; position: relative; }
   .hero .stat { text-align: center; }
-  .hero .stat-num { font-size: 2.6rem; font-weight: 800; }
-  .hero .stat-label { font-size: .9rem; opacity: .75; }
+  .hero .stat-num { font-size: 2.4rem; font-weight: 800; }
+  .hero .stat-label { font-size: .85rem; opacity: .75; }
 
   /* Nav */
   nav {
@@ -62,62 +60,54 @@
   }
   nav .inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 0; overflow-x: auto; }
   nav a {
-    display: block; padding: 14px 18px; text-decoration: none;
-    color: var(--text-muted); font-size: .9rem; font-weight: 600;
+    display: block; padding: 14px 16px; text-decoration: none;
+    color: var(--text-muted); font-size: .88rem; font-weight: 600;
     white-space: nowrap; border-bottom: 2px solid transparent; transition: .2s;
   }
   nav a:hover, nav a.active { color: var(--accent2); border-bottom-color: var(--accent2); }
 
-  /* Layout */
-  .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 32px 20px; }
 
-  section { margin-bottom: 56px; }
+  section { margin-bottom: 48px; }
   section h2 {
-    font-size: 1.7rem; font-weight: 800; margin-bottom: 8px;
-    display: flex; align-items: center; gap: 10px;
+    font-size: 1.6rem; font-weight: 800; margin-bottom: 6px;
+    display: flex; align-items: center; gap: 8px;
   }
-  section h2 .icon { font-size: 1.4rem; }
-  section > .desc { color: var(--text-muted); margin-bottom: 24px; font-size: .95rem; }
+  section h2 .icon { font-size: 1.3rem; }
+  section > .desc { color: var(--text-muted); margin-bottom: 20px; font-size: .92rem; }
 
   /* Cards */
   .card {
     background: var(--card); border-radius: var(--radius);
-    box-shadow: var(--shadow); padding: 24px; margin-bottom: 20px;
+    box-shadow: var(--shadow); padding: 22px; margin-bottom: 18px;
     border: 1px solid var(--border);
   }
-  .card h3 { font-size: 1.15rem; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .card h3 { font-size: 1.1rem; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
 
   /* Route */
   .day-badge {
     display: inline-block; padding: 4px 12px; border-radius: 20px;
-    font-size: .82rem; font-weight: 700; margin-bottom: 12px;
+    font-size: .8rem; font-weight: 700; margin-bottom: 10px;
   }
   .day1 { background: #e8f5e9; color: #2e7d32; }
   .day2 { background: #fff3e0; color: #e65100; }
   .day3 { background: #e3f2fd; color: #1565c0; }
-
-  .route-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
-  .route-stat { display: flex; gap: 8px; align-items: baseline; margin: 4px 0; }
-  .route-stat .label { color: var(--text-muted); font-size: .85rem; min-width: 50px; }
+  .route-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .route-stat { display: flex; gap: 8px; align-items: baseline; margin: 3px 0; }
+  .route-stat .label { color: var(--text-muted); font-size: .83rem; min-width: 48px; }
   .route-stat .val { font-weight: 700; }
-  .elevation-bar {
-    height: 8px; border-radius: 4px; margin: 12px 0;
-    background: linear-gradient(90deg, #4caf50 0%, #ff9800 50%, #e53935 100%);
-  }
 
   /* Tables */
-  .table-wrap { overflow-x: auto; margin: 16px 0; }
-  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
-  th { background: #f5f2ea; text-align: left; padding: 12px 14px; font-weight: 700; white-space: nowrap; }
-  td { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  .table-wrap { overflow-x: auto; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th { background: #f5f2ea; text-align: left; padding: 10px 12px; font-weight: 700; white-space: nowrap; }
+  td { padding: 9px 12px; border-bottom: 1px solid var(--border); }
   tr:hover td { background: #fdfbf6; }
-  .highlight { background: #fef9e7 !important; }
-  .best { color: var(--accent2); font-weight: 700; }
 
   /* Tags */
   .tag {
     display: inline-block; padding: 2px 10px; border-radius: 12px;
-    font-size: .78rem; font-weight: 600; background: var(--tag-bg);
+    font-size: .76rem; font-weight: 600; background: var(--tag-bg);
   }
   .tag.green { background: #e8f5e9; color: #2e7d32; }
   .tag.red { background: #fdecea; color: #c0392b; }
@@ -126,74 +116,80 @@
   /* Recommendation badge */
   .rec {
     display: inline-block; padding: 4px 12px; border-radius: 6px;
-    font-size: .82rem; font-weight: 700; background: var(--accent2); color: #fff;
+    font-size: .8rem; font-weight: 700; background: var(--accent2); color: #fff;
   }
 
-  /* Checklist */
+  /* ===== CHECKABLE CHECKLIST ===== */
   .checklist { list-style: none; }
   .checklist li {
-    padding: 8px 0; border-bottom: 1px solid #f0ece0;
-    display: flex; align-items: center; gap: 10px;
+    padding: 7px 0 7px 32px;
+    border-bottom: 1px solid #f0ece0;
+    position: relative; cursor: pointer;
+    user-select: none; transition: background .15s;
   }
-  .checklist li::before { content: '☐'; font-size: 1.1rem; color: var(--accent2); }
-  .checklist .cat { font-weight: 700; font-size: .95rem; padding-top: 4px; }
-  .gear-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+  .checklist li:hover { background: #fdfbf6; }
+  .checklist li::before {
+    content: '☐'; position: absolute; left: 4px; top: 7px;
+    font-size: 1.15rem; color: #bbb; transition: .15s;
+  }
+  .checklist li.checked::before {
+    content: '☑'; color: var(--accent2);
+  }
+  .checklist li.checked {
+    color: #999; text-decoration: line-through; text-decoration-color: #ccc;
+  }
+  .checklist li.checked .tag { opacity: .6; }
+  .checklist .cat { font-weight: 700; font-size: .93rem; }
+
+  .gear-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
 
   /* Temperature */
-  .temp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-  .temp-card { text-align: center; padding: 20px; border-radius: var(--radius); }
+  .temp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+  .temp-card { text-align: center; padding: 18px; border-radius: var(--radius); }
   .temp-card.cold { background: #e3f2fd; }
   .temp-card.mild { background: #e8f5e9; }
   .temp-card.warm { background: #fff8e1; }
-  .temp-card .temp-num { font-size: 2.6rem; font-weight: 800; }
-  .temp-card .temp-label { color: var(--text-muted); font-size: .85rem; margin-top: 4px; }
+  .temp-card .temp-num { font-size: 2.2rem; font-weight: 800; }
+  .temp-card .temp-label { color: var(--text-muted); font-size: .82rem; margin-top: 2px; }
 
   /* Food */
-  .food-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .food-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
 
   /* Tips */
   .tip-list { list-style: none; }
   .tip-list li {
-    padding: 10px 0; border-bottom: 1px solid #f0ece0;
-    padding-left: 24px; position: relative;
+    padding: 9px 0; border-bottom: 1px solid #f0ece0;
+    padding-left: 22px; position: relative;
   }
-  .tip-list li::before { content: '⚠'; position: absolute; left: 0; top: 10px; font-size: .9rem; }
+  .tip-list li::before { content: '⚠'; position: absolute; left: 0; top: 9px; font-size: .85rem; }
+
+  /* SVG route map */
+  .route-map-svg { width: 100%; max-width: 100%; height: auto; }
+  .route-map-svg text { font-family: inherit; }
+
+  /* Gear decision banner */
+  .gear-decision {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;
+  }
+  .gear-choice {
+    padding: 18px; border-radius: 10px; border-left: 4px solid var(--accent2);
+    background: #f0f7f0;
+  }
 
   /* Responsive */
   @media (max-width: 640px) {
     .hero .stats { gap: 20px; }
-    .hero .stat-num { font-size: 2rem; }
-    .container { padding: 24px 14px; }
-    nav a { padding: 12px 14px; font-size: .82rem; }
+    .hero .stat-num { font-size: 1.8rem; }
+    .container { padding: 20px 14px; }
+    nav a { padding: 12px 12px; font-size: .8rem; }
+    .gear-grid { grid-template-columns: 1fr; }
   }
 
-  /* Print */
   @media print {
     nav, .hero { break-after: avoid; }
     .card { break-inside: avoid; box-shadow: none; border: 1px solid #ccc; }
     body { background: #fff; }
   }
-
-  /* Comparison highlight animation */
-  .winner { position: relative; }
-  .winner::after {
-    content: '✓ 推荐';
-    position: absolute; top: -8px; right: -8px;
-    background: var(--accent2); color: #fff; font-size: .7rem;
-    padding: 2px 8px; border-radius: 10px; font-weight: 700;
-  }
-
-  /* Accordion for mobile */
-  .accordion-toggle { display: none; }
-  @media (max-width: 640px) {
-    .accordion-toggle { display: block; }
-  }
-
-  .score-bar {
-    height: 6px; border-radius: 3px; background: #e0d8c8; margin-top: 4px;
-    overflow: hidden;
-  }
-  .score-bar .fill { height: 100%; border-radius: 3px; background: var(--accent2); }
 </style>
 </head>
 <body>
@@ -206,321 +202,50 @@
     <div class="stat"><div class="stat-num">72</div><div class="stat-label">公里总程</div></div>
     <div class="stat"><div class="stat-num">3061</div><div class="stat-label">最高海拔(m)</div></div>
     <div class="stat"><div class="stat-num">3500+</div><div class="stat-label">累计爬升(m)</div></div>
-    <div class="stat"><div class="stat-num">2-3</div><div class="stat-label">天数</div></div>
+    <div class="stat"><div class="stat-num">3</div><div class="stat-label">天数</div></div>
   </div>
 </header>
 
 <!-- Nav -->
 <nav id="nav">
   <div class="inner">
-    <a href="#route">路线</a>
-    <a href="#weather">天气温度</a>
-    <a href="#tent">帐篷对比</a>
-    <a href="#bag">睡袋对比</a>
     <a href="#checklist">装备清单</a>
     <a href="#food">路餐伙食</a>
+    <a href="#gear">已选装备</a>
+    <a href="#route">路线图</a>
+    <a href="#weather">天气温度</a>
     <a href="#tips">注意事项</a>
   </div>
 </nav>
 
 <div class="container">
 
-<!-- ============ 路线 ============ -->
-<section id="route">
-  <h2><span class="icon">🗺</span> 顺朝路线详解</h2>
-  <p class="desc">顺朝 = 顺时针朝台，从鸿门岩出发，沿东台→南台→西台→中台→北台方向完成闭环。全程约72km，累计爬升3500m+，建议2-3天完成。两人重装，建议3天走法，留出余量。</p>
-
-  <div class="route-grid">
-    <div class="card">
-      <span class="day-badge day1">Day 1</span>
-      <h3>鸿门岩 → 东台 → 护银沟 → 白云寺</h3>
-      <div class="route-stat"><span class="label">距离</span><span class="val">~24km</span></div>
-      <div class="route-stat"><span class="label">爬升</span><span class="val">~800m</span></div>
-      <div class="route-stat"><span class="label">下降</span><span class="val">~1400m</span></div>
-      <div class="route-stat"><span class="label">耗时</span><span class="val">9-11h</span></div>
-      <div class="route-stat"><span class="label">营地</span><span class="val">白云寺附近 / 佛母洞下方</span></div>
-      <p style="margin-top:10px;font-size:.88rem;color:var(--text-muted);">
-        起点鸿门岩(2500m)，先上东台(2796m)看日出，原路返回鸿门岩后南下。经华坪、护银沟一路下降至白云寺。此段多为山脊线，视野开阔，下午注意防晒。
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="day-badge day2">Day 2</span>
-      <h3>白云寺 → 佛母洞 → 南台 → 金阁寺 → 狮子窝 → 西台</h3>
-      <div class="route-stat"><span class="label">距离</span><span class="val">~28km</span></div>
-      <div class="route-stat"><span class="label">爬升</span><span class="val">~1400m</span></div>
-      <div class="route-stat"><span class="label">下降</span><span class="val">~800m</span></div>
-      <div class="route-stat"><span class="label">耗时</span><span class="val">10-12h</span></div>
-      <div class="route-stat"><span class="label">营地</span><span class="val">西台附近 / 吉祥寺</span></div>
-      <p style="margin-top:10px;font-size:.88rem;color:var(--text-muted);">
-        强度最大的一天。佛母洞1680级台阶是热身，南台(2489m)锦绣峰为五台最南端。金阁寺可补水，狮子窝有补给点。傍晚到西台(2773m)可挂单或露营看日落。
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="day-badge day3">Day 3</span>
-      <h3>西台 → 中台 → 澡浴池 → 北台 → 鸿门岩</h3>
-      <div class="route-stat"><span class="label">距离</span><span class="val">~20km</span></div>
-      <div class="route-stat"><span class="label">爬升</span><span class="val">~600m</span></div>
-      <div class="route-stat"><span class="label">下降</span><span class="val">~700m</span></div>
-      <div class="route-stat"><span class="label">耗时</span><span class="val">8-10h</span></div>
-      <div class="route-stat"><span class="label">终点</span><span class="val">鸿门岩(2500m)</span></div>
-      <p style="margin-top:10px;font-size:.88rem;color:var(--text-muted);">
-        五台连穿的精华段。中台(2896m)演教寺规模最大，澡浴池有补给。北台(3061m)为华北最高点——"华北屋脊"。最后一段下坡回鸿门岩，完成闭环。
-      </p>
-    </div>
-  </div>
-
-  <div class="card" style="margin-top:16px;">
-    <h3>⛺ 营地/挂单选项</h3>
-    <div class="table-wrap">
-      <table>
-        <tr><th>位置</th><th>类型</th><th>条件</th><th>费用</th><th>备注</th></tr>
-        <tr><td>白云寺附近</td><td>露营</td><td>有平地、水源</td><td>免费</td><td>Day1推荐营地</td></tr>
-        <tr><td>佛母洞</td><td>挂单</td><td>通铺，简朴</td><td>~50元/人</td><td>备选，旺季可能满</td></tr>
-        <tr><td>南台</td><td>挂单</td><td>通铺，有斋饭</td><td>~50元/人</td><td>风景好，条件一般</td></tr>
-        <tr><td>金阁寺</td><td>露营/挂单</td><td>水源方便</td><td>免费/~50元</td><td>位置适中</td></tr>
-        <tr><td>狮子窝</td><td>挂单</td><td>条件较好，有热水</td><td>~80元/人</td><td>网红打卡点</td></tr>
-        <tr><td>西台</td><td>挂单/露营</td><td>台顶，风大</td><td>~50元/人</td><td>Day2推荐，日落绝美</td></tr>
-        <tr><td>吉祥寺</td><td>挂单</td><td>条件好，有暖气</td><td>~100元/人</td><td>条件最好的挂单点</td></tr>
-        <tr><td>澡浴池</td><td>挂单</td><td>条件好，有热斋饭</td><td>~80元/人</td><td>中台-北台之间</td></tr>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 天气温度 ============ -->
-<section id="weather">
-  <h2><span class="icon">🌡</span> 天气与温度</h2>
-  <p class="desc">五台山六月（端午前后）属于初夏，但台顶海拔高，气候多变，一日可经历四季。<strong>核心原则：按0°C准备保暖，按30°C准备防晒，按暴雨准备防雨。</strong></p>
-
-  <div class="temp-grid">
-    <div class="temp-card cold">
-      <div class="temp-label">台顶夜间</div>
-      <div class="temp-num">-2~5°C</div>
-      <div class="temp-label">体感可达 -5°C（风寒效应）</div>
-    </div>
-    <div class="temp-card mild">
-      <div class="temp-label">台顶白天</div>
-      <div class="temp-num">8~18°C</div>
-      <div class="temp-label">晴天下紫外线极强</div>
-    </div>
-    <div class="temp-card warm">
-      <div class="temp-label">山谷/山下</div>
-      <div class="temp-num">15~28°C</div>
-      <div class="temp-label">护银沟、白云寺等低海拔段</div>
-    </div>
-  </div>
-
-  <div class="card" style="margin-top:20px;">
-    <h3>⚠ 五台山特殊气候风险</h3>
-    <ul class="tip-list">
-      <li><strong>大风：</strong>台顶常年6-8级风，北台阵风可达10级。帐篷必须抗风，选三季帐中的抗风强者，扎营避开风口。</li>
-      <li><strong>强对流：</strong>六月午后易发雷暴，台顶是雷击高发区。遇到雷声立即下撤至低处，远离铁质登山杖和金属件。</li>
-      <li><strong>温差剧烈：</strong>单日温差可达25°C，必须采用洋葱式穿衣法。</li>
-      <li><strong>紫外线：</strong>海拔3000m紫外线强度是海平面的3倍，即使是阴天也要防晒。</li>
-      <li><strong>低能见度：</strong>突降大雾时能见度不足10米，务必携带导航设备（GPS/手机离线地图+充电宝）。</li>
-      <li><strong>端午节天气参考：</strong>历年6月中旬五台山降水概率约30-40%，气温适中但仍需防范极端天气。</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3>🧥 洋葱穿衣法 (Layering System)</h3>
-    <div class="table-wrap">
-      <table>
-        <tr><th>层级</th><th>功能</th><th>推荐单品</th><th>场景</th></tr>
-        <tr><td>内层</td><td>排汗速干</td><td>美利奴羊毛内衣 / 速干T恤</td><td>全程贴身穿</td></tr>
-        <tr><td>中层</td><td>保暖</td><td>Polartec抓绒衣 / 薄羽绒服</td><td>休息时、台顶、早晚</td></tr>
-        <tr><td>外层</td><td>防风防雨</td><td>GTX冲锋衣（防风指数高的）</td><td>大风、降雨、台顶</td></tr>
-        <tr><td>备用层</td><td>极寒备用</td><td>厚羽绒服（营地穿）</td><td>夜间营地、极端降温</td></tr>
-        <tr><td>下装</td><td>速干+防风</td><td>速干裤 + 冲锋裤（备）</td><td>全程</td></tr>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 帐篷对比 ============ -->
-<section id="tent">
-  <h2><span class="icon">⛺</span> 双人帐篷对比</h2>
-  <p class="desc">五台山选帐核心指标：<strong>抗风性 > 重量 > 防水 > 空间 > 价格</strong>。台顶大风是最大威胁，帐篷必须能扛住6-8级持续风。双人帐推荐空间1.2m+宽。</p>
-
-  <div class="table-wrap card">
-    <h3>综合对比表</h3>
-    <table>
-      <thead>
-        <tr><th>型号</th><th>重量</th><th>外帐防水</th><th>帐底防水</th><th>帐杆</th><th>抗风</th><th>内帐宽</th><th>价格</th><th>评价</th></tr>
-      </thead>
-      <tbody>
-        <tr class="highlight">
-          <td><strong>三峰出 飘云2</strong> <span class="rec">首推</span></td>
-          <td>1.65kg</td><td>5000mm</td><td>5000mm</td><td>7001铝杆</td><td>⭐⭐⭐⭐⭐</td><td>130cm</td><td>¥798-898</td>
-          <td>抗风王者，五台山首选。双交叉杆结构极其稳，15D轻量但耐造。性价比无敌。</td>
-        </tr>
-        <tr>
-          <td>挪客 冷山UL2</td>
-          <td>1.85kg</td><td>2000mm</td><td>4000mm</td><td>7001铝杆</td><td>⭐⭐⭐⭐</td><td>130cm</td><td>¥599-699</td>
-          <td>经典入门帐，皮实耐造。偏重但可靠。防水指数偏低，暴雨需注意。</td>
-        </tr>
-        <tr>
-          <td><strong>静星 云雀2</strong> <span class="tag green">黑马</span></td>
-          <td>1.48kg</td><td>5000mm</td><td>5000mm</td><td>7001铝杆</td><td>⭐⭐⭐⭐</td><td>125cm</td><td>¥699-799</td>
-          <td>重量最轻，双人帐UL标杆。空间略窄但够用。抗风略逊飘云2。</td>
-        </tr>
-        <tr>
-          <td>挪客 云尚2</td>
-          <td>1.35kg</td><td>3000mm</td><td>4000mm</td><td>7001铝杆</td><td>⭐⭐⭐</td><td>120cm</td><td>¥499-599</td>
-          <td>超轻但牺牲抗风。仅适合低海拔徒步，五台山台顶不推荐。</td>
-        </tr>
-        <tr>
-          <td>MSR Hubba Hubba NX2</td>
-          <td>1.72kg</td><td>1200mm</td><td>3000mm</td><td>Easton Syclone</td><td>⭐⭐⭐⭐</td><td>127cm</td><td>¥2800-3200</td>
-          <td>进口标杆，空间感极好。但防水指数偏低+价格高，性价比不如国产。</td>
-        </tr>
-        <tr>
-          <td>Big Agnes Copper Spur HV UL2</td>
-          <td>1.42kg</td><td>1200mm</td><td>1200mm</td><td>DAC Featherlite</td><td>⭐⭐⭐</td><td>132cm</td><td>¥3200-3800</td>
-          <td>最轻的进口双人帐之一，空间大。抗风一般，不适合五台山台顶扎营。</td>
-        </tr>
-        <tr>
-          <td>凯乐石 秋梦2</td>
-          <td>2.1kg</td><td>3000mm</td><td>5000mm</td><td>铝杆</td><td>⭐⭐⭐⭐</td><td>135cm</td><td>¥699-899</td>
-          <td>空间最大，皮实。重量较重，适合不在乎重量的队伍。</td>
-        </tr>
-        <tr>
-          <td>三峰出 征途2</td>
-          <td>1.9kg</td><td>5000mm</td><td>5000mm</td><td>7001铝杆</td><td>⭐⭐⭐⭐⭐</td><td>135cm</td><td>¥699-799</td>
-          <td>四季帐，抗风抗雪。偏重但极端天气最安全。适合对天气没底的队伍。</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="card">
-    <h3>🏆 推荐结论</h3>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;">
-      <div style="padding:16px;background:#f0f7f0;border-radius:10px;border-left:4px solid var(--accent2);">
-        <strong>预算最优：三峰出 飘云2</strong>（¥798）<br>
-        <span style="font-size:.9rem;color:var(--text-muted);">抗风最强、防水5000mm、重量1.65kg——五台山最佳选择。两人分摊每人仅400元。强烈推荐。</span>
-      </div>
-      <div style="padding:16px;background:#fef9e7;border-radius:10px;border-left:4px solid var(--accent);">
-        <strong>轻量之选：静星 云雀2</strong>（¥699）<br>
-        <span style="font-size:.9rem;color:var(--text-muted);">比飘云2轻170g，价格更便宜。但抗风略逊，建议选低海拔营地（白云寺、金阁寺）。</span>
-      </div>
-      <div style="padding:16px;background:#fef9e7;border-radius:10px;border-left:4px solid #e67e22;">
-        <strong>极端天气兜底：三峰出 征途2</strong>（¥699）<br>
-        <span style="font-size:.9rem;color:var(--text-muted);">四季帐，能扛雪压。多200g换来绝对安心。适合端午天气不稳定的年份。</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 睡袋对比 ============ -->
-<section id="bag">
-  <h2><span class="icon">🛏</span> 单人木乃伊睡袋对比</h2>
-  <p class="desc">五台山六月夜间温度0~5°C（台顶可达-2°C），考虑风寒效应，睡袋舒适温标应覆盖 <strong>-5°C ~ 0°C</strong>。<strong>鹅绒 vs 鸭绒：</strong>鹅绒蓬松度更高、无异味、压缩性好，多花200-300元值得。</p>
-
-  <div class="table-wrap card">
-    <h3>综合对比表</h3>
-    <table>
-      <thead>
-        <tr><th>型号</th><th>填充</th><th>充绒量</th><th>蓬松度</th><th>舒适温标</th><th>极限温标</th><th>总重</th><th>价格</th><th>评价</th></tr>
-      </thead>
-      <tbody>
-        <tr class="highlight">
-          <td><strong>黑冰 B700</strong> <span class="rec">首推</span></td>
-          <td>鹅绒</td><td>700g</td><td>700FP</td><td>-3°C</td><td>-9°C</td><td>1050g</td><td>¥799-899</td>
-          <td>国产标杆，温标准确不虚标。700FP鹅绒无异味，压缩性好。五台山最佳温标匹配。</td>
-        </tr>
-        <tr>
-          <td><strong>黑冰 G700</strong></td>
-          <td>鹅绒</td><td>700g</td><td>700+FP</td><td>-5°C</td><td>-12°C</td><td>980g</td><td>¥999-1199</td>
-          <td>B系列升级版，更轻更暖。预算充裕可直接上G系列。略微超出五台山需求。</td>
-        </tr>
-        <tr>
-          <td>挪客 SP700</td>
-          <td>鸭绒</td><td>700g</td><td>650FP</td><td>0°C</td><td>-5°C</td><td>1180g</td><td>¥459-559</td>
-          <td>性价比高但温标偏高。鸭绒有轻微气味，潮湿环境下保暖下降明显。0°C舒适温标在五台山偏紧。</td>
-        </tr>
-        <tr>
-          <td>挪客 SP550</td>
-          <td>鸭绒</td><td>550g</td><td>650FP</td><td>3°C</td><td>-3°C</td><td>980g</td><td>¥339-399</td>
-          <td><span class="tag red">不推荐五台山</span>温标不够，夜间会冷。仅适合盛夏低海拔露营。</td>
-        </tr>
-        <tr>
-          <td>黑冰 E700</td>
-          <td>鸭绒</td><td>700g</td><td>650FP</td><td>-2°C</td><td>-8°C</td><td>1150g</td><td>¥499-599</td>
-          <td>黑冰鸭绒线，比挪客SP700温标更靠谱。预算有限又想要黑冰品质的折中选择。</td>
-        </tr>
-        <tr>
-          <td>天石 极光700</td>
-          <td>鸭绒</td><td>700g</td><td>600FP</td><td>0°C</td><td>-6°C</td><td>1200g</td><td>¥429-529</td>
-          <td>老牌国产，品控稳定。温标偏保守（靠谱），但重量和压缩性不如黑冰。</td>
-        </tr>
-        <tr>
-          <td>安地斯 柠檬700</td>
-          <td>鹅绒</td><td>700g</td><td>700FP</td><td>-3°C</td><td>-10°C</td><td>1020g</td><td>¥899-999</td>
-          <td>小众精品，鹅绒品质好。和黑冰B700同级，价格略贵但细节不错。</td>
-        </tr>
-        <tr>
-          <td>黑冰 B400</td>
-          <td>鹅绒</td><td>400g</td><td>700FP</td><td>5°C</td><td>0°C</td><td>720g</td><td>¥599-699</td>
-          <td><span class="tag red">不推荐五台山</span>温标严重不够。适合夏季低海拔。</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="card">
-    <h3>🏆 推荐结论</h3>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;">
-      <div style="padding:16px;background:#f0f7f0;border-radius:10px;border-left:4px solid var(--accent2);">
-        <strong>最优选择：黑冰 B700</strong>（¥799-899）<br>
-        <span style="font-size:.9rem;color:var(--text-muted);">鹅绒700FP，舒适-3°C完美匹配五台山。不虚标、无异味、压缩性好。两人各买一个，最稳的选择。</span>
-      </div>
-      <div style="padding:16px;background:#fef9e7;border-radius:10px;border-left:4px solid var(--accent);">
-        <strong>预算之选：黑冰 E700</strong>（¥499-599）<br>
-        <span style="font-size:.9rem;color:var(--text-muted);">鸭绒版B700，温标略高但够用。和SP700同价位，品牌品控更好。能接受鸭绒气味就选它。</span>
-      </div>
-      <div style="padding:16px;background:#f0f7f0;border-radius:10px;border-left:4px solid #2471a3;">
-        <strong>升级之选：黑冰 G700</strong>（¥999-1199）<br>
-        <span style="font-size:.9rem;color:var(--text-muted);">更高蓬松度，更轻更保暖。如果以后还有高海拔/冬季徒步计划，一步到位更划算。</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="card" style="margin-top:20px;">
-    <h3>📊 挪客SP700 vs SP550: 为什么SP700勉强够、SP550不够？</h3>
-    <p>五台山六月台顶夜间气温约0~5°C，风力6-8级时体感温度再降5-8°C。<strong>SP550舒适温标3°C</strong>——意味着在3°C环境下你只能"不冷但不暖和"，实际台顶夜间你会明显感觉冷，影响睡眠和第二天的体力恢复。<strong>SP700舒适温标0°C</strong>勉强踩线，穿上一件薄羽绒服+抓绒裤可以撑到-3°C左右。而<strong>黑冰B700舒适-3°C</strong>则刚好匹配最冷情况，不需要额外的"自救"穿着。</p>
-    <p style="margin-top:8px;color:var(--accent);"><strong>一句话：五台山选睡袋，舒适温标 ≤ 0°C 是底线，≤ -3°C 是安心线。</strong></p>
-  </div>
-</section>
-
-<!-- ============ 装备清单 ============ -->
+<!-- ============ 装备清单（置顶） ============ -->
 <section id="checklist">
-  <h2><span class="icon">🎒</span> 完整装备清单</h2>
-  <p class="desc">现有装备：小鹰50L背包、迪卡侬38L背包、衣服装备齐全。以下为完整清单，<span class="tag green">绿色</span>为已有，<span class="tag red">红色</span>为待购。</p>
+  <h2><span class="icon">🎒</span> 完整装备清单 <span style="font-size:.8rem;font-weight:400;color:var(--text-muted);">（点击勾选 ✓）</span></h2>
+  <p class="desc">现有装备：小鹰50L背包、迪卡侬38L背包、衣服装备齐全。<span class="tag green">绿色</span>=已有，<span class="tag red">红色</span>=待购，点击条目即可打勾标记已备好。</p>
 
   <div class="gear-grid">
     <!-- 睡眠系统 -->
     <div class="card">
       <h3>🛏 睡眠系统</h3>
-      <ul class="checklist">
-        <li class="cat"><span class="tag red">待购</span> 双人帐篷 ~1.6kg → 推荐飘云2</li>
-        <li class="cat"><span class="tag red">待购×2</span> 睡袋 ~1kg/个 → 推荐黑冰B700</li>
+      <ul class="checklist" data-group="sleep">
+        <li><span class="tag red">待购</span> 三峰出 飘云2 双人帐篷 1.65kg</li>
+        <li><span class="tag red">待购×2</span> 黑冰 B700 鹅绒睡袋 700FP 1050g</li>
         <li><span class="tag green">已有</span> 防潮垫（蛋巢/充气垫）</li>
         <li>充气枕头（可选）</li>
-        <li>帐篷地布/急救毯（铺帐底）</li>
+        <li>帐篷地布 / 急救毯（铺帐底）</li>
       </ul>
     </div>
 
     <!-- 背负系统 -->
     <div class="card">
       <h3>🎒 背负系统</h3>
-      <ul class="checklist">
-        <li><span class="tag green">已有</span> 小鹰50L 主背包</li>
-        <li><span class="tag green">已有</span> 迪卡侬38L 副背包</li>
+      <ul class="checklist" data-group="carry">
+        <li><span class="tag green">已有</span> 小鹰 50L 主背包</li>
+        <li><span class="tag green">已有</span> 迪卡侬 38L 副背包</li>
         <li>背包防雨罩 ×2</li>
-        <li>防水袋/压缩袋（睡袋衣物用）</li>
+        <li>防水袋 / 压缩袋（睡袋衣物用）</li>
         <li>垃圾袋（大号，多带几个）</li>
       </ul>
     </div>
@@ -528,7 +253,7 @@
     <!-- 衣物系统 -->
     <div class="card">
       <h3>👕 衣物系统（每人）</h3>
-      <ul class="checklist">
+      <ul class="checklist" data-group="clothing">
         <li><span class="tag green">已有</span> 速干内衣裤 ×2</li>
         <li><span class="tag green">已有</span> 速干徒步袜 ×3</li>
         <li><span class="tag green">已有</span> 速干T恤/长袖 ×2</li>
@@ -537,38 +262,38 @@
         <li><span class="tag green">已有</span> 冲锋裤 / 速干裤</li>
         <li>营地羽绒服（厚款，营地穿）</li>
         <li>营地裤（舒适保暖即可）</li>
-        <li>备用内衣裤袜1套（放车上/终点）</li>
+        <li>备用内衣裤袜 1套（放车上/终点）</li>
       </ul>
     </div>
 
     <!-- 鞋帽配件 -->
     <div class="card">
       <h3>👟 鞋帽配件</h3>
-      <ul class="checklist">
-        <li>中高帮徒步鞋（防水GTX）</li>
-        <li>营地鞋/溯溪鞋（轻便拖鞋）</li>
+      <ul class="checklist" data-group="accessories">
+        <li>中高帮徒步鞋（防水 GTX）</li>
+        <li>营地鞋 / 溯溪鞋（轻便拖鞋）</li>
         <li>遮阳帽 + 保暖帽（毛线帽）</li>
         <li>太阳镜 / 运动墨镜</li>
-        <li>头巾/魔术巾（防晒+擦汗）</li>
+        <li>头巾 / 魔术巾（防晒+擦汗）</li>
         <li>手套（防晒薄手套 + 保暖手套）</li>
         <li>雪套（可选，防碎石/露水）</li>
-        <li>护膝 ×2（下降多，强烈推荐）</li>
+        <li>护膝 ×2（下降多，强烈推荐！）</li>
       </ul>
     </div>
 
     <!-- 炊事餐饮 -->
     <div class="card">
       <h3>🍳 炊事餐饮</h3>
-      <ul class="checklist">
-        <li>炉头 + 气罐（高山气罐×2）</li>
+      <ul class="checklist" data-group="cooking">
+        <li>炉头 + 气罐（高山气罐 ×2，五台山火车站旁户外店可买）</li>
         <li>锅具套装（1-2人套锅）</li>
-        <li>钛杯/折叠碗 ×2</li>
-        <li>折叠筷/勺 ×2</li>
-        <li>打火机/打火石（备用）</li>
+        <li>钛杯 / 折叠碗 ×2</li>
+        <li>折叠筷 / 勺 ×2</li>
+        <li>打火机 / 打火石（备用）</li>
         <li>挡风板</li>
-        <li>水袋/水瓶（每人2-3L容量）</li>
+        <li>水袋 / 水瓶（每人 2-3L 容量）</li>
         <li>保温杯（500ml+，喝热水用）</li>
-        <li>净水器/净水片（可选，应急）</li>
+        <li>净水器 / 净水片（可选，应急）</li>
         <li>折叠水桶（营地取水用）</li>
       </ul>
     </div>
@@ -576,13 +301,12 @@
     <!-- 电子设备 -->
     <div class="card">
       <h3>📱 电子设备</h3>
-      <ul class="checklist">
-        <li>手机 + 离线地图（两步路/六只脚）</li>
+      <ul class="checklist" data-group="electronics">
+        <li>手机 + 离线地图（两步路/六只脚提前下载轨迹）</li>
         <li>充电宝 ×2（20000mAh+）</li>
         <li>头灯 + 备用电池</li>
-        <li>对讲机（可选，山区无信号）</li>
-        <li>运动手表/手环</li>
-        <li>相机（可选）</li>
+        <li>对讲机（可选，山区大部无信号）</li>
+        <li>运动手表 / 手环</li>
         <li>数据线 + 多口充电器</li>
       </ul>
     </div>
@@ -590,15 +314,15 @@
     <!-- 安全防护 -->
     <div class="card">
       <h3>🆘 安全与防护</h3>
-      <ul class="checklist">
-        <li>急救包（创可贴、碘伏、绷带、止痛药、感冒药、肠胃药、高原反应药）</li>
-        <li>防晒霜 SPF50+ （每2h补涂）</li>
+      <ul class="checklist" data-group="safety">
+        <li>急救包（创可贴、碘伏、绷带、止痛药、感冒药、肠胃药、高反药）</li>
+        <li>防晒霜 SPF50+（每2h补涂）</li>
         <li>润唇膏（带防晒）</li>
         <li>登山杖 ×2（强烈推荐双杖！）</li>
-        <li>雨衣（非一次性，要靠谱的）</li>
-        <li>救生毯/急救毯</li>
+        <li>雨衣（非一次性，靠谱的）</li>
+        <li>救生毯 / 急救毯</li>
         <li>口哨</li>
-        <li>多功能刀具/瑞士军刀</li>
+        <li>多功能刀具 / 瑞士军刀</li>
         <li>现金（寺庙挂单/随喜用）</li>
         <li>身份证</li>
       </ul>
@@ -607,58 +331,57 @@
     <!-- 个人卫生 -->
     <div class="card">
       <h3>🧴 个人卫生</h3>
-      <ul class="checklist">
+      <ul class="checklist" data-group="hygiene">
         <li>速干毛巾</li>
-        <li>纸巾/湿巾（多带）</li>
-        <li>牙刷+牙膏（小包装）</li>
-        <li>小瓶洗手液/免洗洗手液</li>
-        <li>女生用品</li>
-        <li>防晒修复/晒后修复霜</li>
+        <li>纸巾 / 湿巾（多带）</li>
+        <li>牙刷 + 牙膏（小包装）</li>
+        <li>小瓶洗手液 / 免洗洗手液</li>
+        <li>防晒修复 / 晒后修复霜</li>
       </ul>
     </div>
   </div>
 
-  <div class="card" style="margin-top:20px;">
+  <div class="card">
     <h3>📦 重量分配建议（两人）</h3>
     <div class="table-wrap">
       <table>
         <tr><th>队友</th><th>背包</th><th>背负内容</th><th>预估重量</th></tr>
-        <tr><td>A（体力较强）</td><td>小鹰50L</td><td>帐篷+炉头锅具+气罐+食物+挡风板+急救包</td><td>12-15kg</td></tr>
-        <tr><td>B</td><td>迪卡侬38L</td><td>两个睡袋+防潮垫+衣物+水+充电宝</td><td>10-12kg</td></tr>
+        <tr><td>A（体力较强）</td><td>小鹰 50L</td><td>帐篷 + 炉头锅具 + 气罐 + 食物 + 挡风板 + 急救包</td><td>12-15kg</td></tr>
+        <tr><td>B</td><td>迪卡侬 38L</td><td>两个睡袋 + 防潮垫 + 衣物 + 水 + 充电宝</td><td>10-12kg</td></tr>
       </table>
     </div>
-    <p style="margin-top:12px;font-size:.88rem;color:var(--text-muted);">
-      总体每人控制在<strong>10-15kg</strong>（含水和食物）。五台山沿途有寺庙可补水，出发时可少背水（每人1.5L即可），到寺庙再补。
+    <p style="margin-top:10px;font-size:.85rem;color:var(--text-muted);">
+      总体每人控制在 <strong>10-15kg</strong>（含水和食物）。五台山沿途寺庙可补水，出发时每人1.5L即可，到寺庙再补。
     </p>
   </div>
 </section>
 
-<!-- ============ 路餐伙食 ============ -->
+<!-- ============ 路餐伙食（提前） ============ -->
 <section id="food">
-  <h2><span class="icon">🍜</span> 路餐与营地伙食</h2>
+  <h2><span class="icon">🍜</span> 路餐与营地伙食 <span style="font-size:.8rem;font-weight:400;color:var(--text-muted);">（点击勾选 ✓）</span></h2>
   <p class="desc">72km重装消耗巨大，每人每天需摄入 <strong>2500-3500大卡</strong>。路上补给点有限，需自带2天半的食物。</p>
 
   <div class="food-grid">
     <div class="card">
       <h3>🥪 行动粮（边走边吃）</h3>
-      <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:12px;">高碳水+快吸收，每1-2小时补充一次</p>
-      <ul class="checklist">
+      <p style="color:var(--text-muted);font-size:.84rem;margin-bottom:10px;">高碳水+快吸收，每1-2小时补充一次</p>
+      <ul class="checklist" data-group="snacks">
         <li>能量胶 ×6-8条/人</li>
         <li>能量棒/蛋白棒 ×4-6条/人</li>
-        <li>牛肉干/猪肉脯</li>
+        <li>牛肉干 / 猪肉脯</li>
         <li>坚果混合包（腰果、杏仁、核桃）</li>
         <li>巧克力 / M&M豆</li>
-        <li>葡萄干/蔓越莓干</li>
-        <li>盐丸/电解质片（防抽筋）</li>
+        <li>葡萄干 / 蔓越莓干</li>
+        <li>盐丸 / 电解质片（防抽筋）</li>
         <li>士力架 ×若干</li>
       </ul>
     </div>
 
     <div class="card">
       <h3>🍳 营地正餐</h3>
-      <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:12px;">热食补充体能，恢复士气</p>
-      <ul class="checklist">
-        <li><strong>早餐：</strong>燕麦片+奶粉+坚果碎（热水泡）、速溶咖啡/茶</li>
+      <p style="color:var(--text-muted);font-size:.84rem;margin-bottom:10px;">热食补充体能，恢复士气</p>
+      <ul class="checklist" data-group="meals">
+        <li><strong>早餐D1/D2：</strong>燕麦片+奶粉+坚果碎（热水泡）+ 速溶咖啡/茶</li>
         <li><strong>早餐备选：</strong>冻干粥、压缩饼干+热水</li>
         <li><strong>晚餐D1：</strong>冻干米饭/方便面 + 卤蛋 + 火腿肠 + 紫菜汤</li>
         <li><strong>晚餐D2：</strong>山之厨冻干饭 / 意面 + 肉酱包 + 速溶汤</li>
@@ -668,7 +391,7 @@
 
     <div class="card">
       <h3>💧 饮水与补充</h3>
-      <ul class="checklist">
+      <ul class="checklist" data-group="drinks">
         <li>电解质粉/泡腾片（每天2-3片）</li>
         <li>盐丸（每小时1粒，天热加倍）</li>
         <li>葡萄糖冲剂（快速补能）</li>
@@ -683,19 +406,274 @@
       <div class="table-wrap">
         <table>
           <tr><th>类别</th><th>物品</th><th>数量</th></tr>
-          <tr><td>主食</td><td>冻干米饭/山之厨</td><td>4包</td></tr>
-          <tr><td>主食</td><td>方便面/挂面</td><td>4包</td></tr>
+          <tr><td>主食</td><td>冻干米饭 / 山之厨</td><td>4包</td></tr>
+          <tr><td>主食</td><td>方便面 / 挂面</td><td>4包</td></tr>
           <tr><td>早餐</td><td>即食燕麦片</td><td>200g</td></tr>
           <tr><td>蛋白</td><td>卤蛋</td><td>6个</td></tr>
-          <tr><td>蛋白</td><td>火腿肠/腊肠</td><td>6根</td></tr>
-          <tr><td>零食</td><td>能量棒+能量胶</td><td>12+12条</td></tr>
-          <tr><td>零食</td><td>坚果+果干</td><td>500g混合</td></tr>
+          <tr><td>蛋白</td><td>火腿肠 / 腊肠</td><td>6根</td></tr>
+          <tr><td>零食</td><td>能量棒 + 能量胶</td><td>12+12条</td></tr>
+          <tr><td>零食</td><td>坚果 + 果干</td><td>500g混合</td></tr>
           <tr><td>零食</td><td>牛肉干</td><td>300g</td></tr>
           <tr><td>饮品</td><td>电解质粉</td><td>20条</td></tr>
-          <tr><td>饮品</td><td>咖啡/茶包</td><td>各6包</td></tr>
-          <tr><td>调味</td><td>盐包+油包+辣酱</td><td>适量</td></tr>
+          <tr><td>饮品</td><td>咖啡 / 茶包</td><td>各6包</td></tr>
+          <tr><td>调味</td><td>盐包 + 油包 + 辣酱</td><td>适量</td></tr>
         </table>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 已选装备 ============ -->
+<section id="gear">
+  <h2><span class="icon">✅</span> 已定装备方案</h2>
+  <p class="desc">经过对比，确定以下搭配方案，兼顾抗风、保暖、重量和预算。</p>
+
+  <div class="gear-decision">
+    <div class="gear-choice">
+      <h3 style="margin:0 0 8px 0;">⛺ 三峰出 飘云2 双人帐篷</h3>
+      <table style="font-size:.87rem;">
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">重量</td><td style="border:none;padding:3px 0;"><strong>1.65kg</strong></td></tr>
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">防水</td><td style="border:none;padding:3px 0;">外帐5000mm / 帐底5000mm</td></tr>
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">帐杆</td><td style="border:none;padding:3px 0;">7001铝合金双交叉结构</td></tr>
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">内帐宽</td><td style="border:none;padding:3px 0;">130cm（两人刚好）</td></tr>
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">价格</td><td style="border:none;padding:3px 0;"><strong style="color:var(--accent2);">¥798</strong></td></tr>
+      </table>
+      <p style="font-size:.82rem;color:var(--text-muted);margin-top:6px;">抗风王者，五台山首选。双交叉杆稳如泰山，15D尼龙轻量耐造。</p>
+    </div>
+
+    <div class="gear-choice">
+      <h3 style="margin:0 0 8px 0;">🛏 黑冰 B700 木乃伊睡袋 ×2</h3>
+      <table style="font-size:.87rem;">
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">填充</td><td style="border:none;padding:3px 0;">鹅绒 700g / 700FP</td></tr>
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">舒适温标</td><td style="border:none;padding:3px 0;"><strong>-3°C</strong>（极限 -9°C）</td></tr>
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">总重</td><td style="border:none;padding:3px 0;">1050g / 个</td></tr>
+        <tr><td style="border:none;padding:3px 8px 3px 0;color:var(--text-muted);">价格</td><td style="border:none;padding:3px 0;"><strong style="color:var(--accent2);">¥799-899 ×2</strong></td></tr>
+      </table>
+      <p style="font-size:.82rem;color:var(--text-muted);margin-top:6px;">国产标杆，温标准确不虚标。鹅绒无异味，-3°C完美匹配五台山台顶夜间温度。</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px;text-align:center;">
+    <p style="font-size:.95rem;">装备总投入：<strong style="color:var(--accent2);font-size:1.1rem;">约 ¥2,400-2,600</strong>（帐篷+两个睡袋），两人分摊每人约 ¥1,200-1,300</p>
+  </div>
+</section>
+
+<!-- ============ 路线 ============ -->
+<section id="route">
+  <h2><span class="icon">🗺</span> 顺朝路线图</h2>
+  <p class="desc">顺朝 = 顺时针朝台，鸿门岩出发 → 东台 → 南台 → 西台 → 中台 → 北台 → 回到鸿门岩，全程72km，累计爬升3500m+。3天走法留有余量。</p>
+
+  <!-- SVG 海拔剖面图 -->
+  <div class="card" style="padding:12px;">
+    <h3>📈 海拔剖面图</h3>
+    <svg class="route-map-svg" viewBox="0 0 1000 350" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#e8f0fe"/>
+          <stop offset="100%" stop-color="#f8f6f0"/>
+        </linearGradient>
+        <linearGradient id="d1g" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#4caf50" stop-opacity="0.3"/>
+          <stop offset="100%" stop-color="#4caf50" stop-opacity="0.05"/>
+        </linearGradient>
+        <linearGradient id="d2g" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#ff9800" stop-opacity="0.3"/>
+          <stop offset="100%" stop-color="#ff9800" stop-opacity="0.05"/>
+        </linearGradient>
+        <linearGradient id="d3g" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#2196f3" stop-opacity="0.3"/>
+          <stop offset="100%" stop-color="#2196f3" stop-opacity="0.05"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Background -->
+      <rect x="0" y="0" width="1000" height="350" fill="url(#sky)" rx="8"/>
+
+      <!-- Grid lines -->
+      <g stroke="#e0d8c8" stroke-width="0.5" stroke-dasharray="4,4">
+        <line x1="80" y1="50" x2="960" y2="50"/>
+        <line x1="80" y1="100" x2="960" y2="100"/>
+        <line x1="80" y1="150" x2="960" y2="150"/>
+        <line x1="80" y1="200" x2="960" y2="200"/>
+        <line x1="80" y1="250" x2="960" y2="250"/>
+        <line x1="80" y1="300" x2="960" y2="300"/>
+      </g>
+
+      <!-- Y axis labels (elevation) -->
+      <g font-size="10" fill="#999" text-anchor="end">
+        <text x="75" y="54">3000m</text>
+        <text x="75" y="104">2500m</text>
+        <text x="75" y="154">2000m</text>
+        <text x="75" y="204">1500m</text>
+        <text x="75" y="254">1000m</text>
+        <text x="75" y="304">500m</text>
+      </g>
+
+      <!-- Elevation profile: 3000m(y=50) to 1000m(y=250), linear mapping -->
+      <!-- Each 100m = 10px, so 3061m → y=50+((3000-3061)/100)*10 ≈ 44, 1500m → y=50+((3000-1500)/100)*10 = 200 -->
+      <!-- Points: (km, elevation) mapped to (x, y) -->
+      <!-- Day 1: 鸿门岩(km0, 2500) → 东台(km2, 2796) → 鸿门岩(km4, 2500) → 华坪(km12, 1800) → 护银沟(km18, 1650) → 白云寺(km24, 1550) -->
+      <!-- Day 2: 白云寺(km24, 1550) → 佛母洞(km27, 1700) → 南台(km33, 2489) → 金阁寺(km38, 2000) → 狮子窝(km43, 2200) → 西台(km52, 2773) -->
+      <!-- Day 3: 西台(km52, 2773) → 中台(km57, 2896) → 澡浴池(km60, 2700) → 北台(km65, 3061) → 鸿门岩(km72, 2500) -->
+
+      <!-- Area fills first -->
+      <polygon points="80,100 92,72 104,100 144,170 174,185 204,195 204,300 80,300" fill="url(#d1g)"/>
+      <polygon points="204,195 219,180 249,101 274,150 299,130 344,72 344,300 204,300" fill="url(#d2g)"/>
+      <polygon points="344,72 369,60 384,80 409,44 444,100 444,300 344,300" fill="url(#d3g)"/>
+
+      <!-- Line -->
+      <polyline points="80,100 92,72 104,100 144,170 174,185 204,195 219,180 249,101 274,150 299,130 344,72 369,60 384,80 409,44 444,100"
+        fill="none" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+
+      <!-- Day separator lines -->
+      <line x1="204" y1="60" x2="204" y2="310" stroke="#ccc" stroke-width="1" stroke-dasharray="6,4"/>
+      <line x1="344" y1="60" x2="344" y2="310" stroke="#ccc" stroke-width="1" stroke-dasharray="6,4"/>
+
+      <!-- Waypoints -->
+      <g font-size="9" text-anchor="middle">
+        <!-- Day 1 -->
+        <circle cx="80" cy="100" r="5" fill="#2e7d32"/><text x="80" y="92" fill="#2e7d32" font-weight="700">鸿门岩</text><text x="80" y="118" fill="#999">2500m</text>
+        <circle cx="92" cy="72" r="4" fill="#2e7d32"/><text x="92" y="64" fill="#2e7d32">东台</text><text x="92" y="82" fill="#999">2796m</text>
+        <circle cx="174" cy="185" r="3" fill="#2e7d32"/><text x="174" y="202" fill="#666">护银沟</text>
+        <circle cx="204" cy="195" r="4" fill="#2e7d32"/><text x="204" y="212" fill="#2e7d32" font-weight="700">白云寺</text>
+        <!-- Day 2 -->
+        <circle cx="249" cy="101" r="4" fill="#e65100"/><text x="249" y="93" fill="#e65100">南台</text><text x="249" y="114" fill="#999">2489m</text>
+        <circle cx="274" cy="150" r="3" fill="#e65100"/><text x="274" y="167" fill="#666">金阁寺</text>
+        <circle cx="299" cy="130" r="3" fill="#e65100"/><text x="299" y="123" fill="#666">狮子窝</text>
+        <circle cx="344" cy="72" r="4" fill="#e65100"/><text x="344" y="64" fill="#e65100">西台</text><text x="344" y="82" fill="#999">2773m</text>
+        <!-- Day 3 -->
+        <circle cx="369" cy="60" r="4" fill="#1565c0"/><text x="369" y="52" fill="#1565c0">中台</text><text x="369" y="78" fill="#999">2896m</text>
+        <circle cx="384" cy="80" r="3" fill="#1565c0"/><text x="395" y="80" fill="#666">澡浴池</text>
+        <circle cx="409" cy="44" r="5" fill="#1565c0"/><text x="409" y="36" fill="#1565c0" font-weight="700">北台</text><text x="409" y="54" fill="#999">3061m</text>
+        <circle cx="444" cy="100" r="5" fill="#1565c0"/><text x="444" y="92" fill="#1565c0" font-weight="700">鸿门岩</text><text x="444" y="118" fill="#999">2500m</text>
+      </g>
+
+      <!-- Day labels -->
+      <g font-size="11" font-weight="700" text-anchor="middle">
+        <text x="142" y="320" fill="#2e7d32">Day 1 · 24km</text>
+        <text x="274" y="320" fill="#e65100">Day 2 · 28km</text>
+        <text x="394" y="320" fill="#1565c0">Day 3 · 20km</text>
+      </g>
+
+      <!-- X axis -->
+      <g font-size="9" fill="#999" text-anchor="middle">
+        <text x="80" y="335">0km</text>
+        <text x="152" y="335">12km</text>
+        <text x="204" y="335">24km</text>
+        <text x="274" y="335">38km</text>
+        <text x="344" y="335">52km</text>
+        <text x="394" y="335">60km</text>
+        <text x="444" y="335">72km</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Day cards -->
+  <div class="route-grid" style="margin-top:18px;">
+    <div class="card">
+      <span class="day-badge day1">Day 1</span>
+      <h3>鸿门岩 → 东台 → 护银沟 → 白云寺</h3>
+      <div class="route-stat"><span class="label">距离</span><span class="val">~24km</span></div>
+      <div class="route-stat"><span class="label">爬升</span><span class="val">~800m</span></div>
+      <div class="route-stat"><span class="label">下降</span><span class="val">~1400m</span></div>
+      <div class="route-stat"><span class="label">耗时</span><span class="val">9-11h</span></div>
+      <div class="route-stat"><span class="label">营地</span><span class="val">白云寺附近</span></div>
+      <p style="margin-top:8px;font-size:.85rem;color:var(--text-muted);">
+        鸿门岩(2500m)出发，先上东台(2796m)看日出，返回后南下。经华坪、护银沟一路下降至白云寺。此段多为山脊线，视野开阔。
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="day-badge day2">Day 2</span>
+      <h3>白云寺 → 佛母洞 → 南台 → 金阁寺 → 狮子窝 → 西台</h3>
+      <div class="route-stat"><span class="label">距离</span><span class="val">~28km</span></div>
+      <div class="route-stat"><span class="label">爬升</span><span class="val">~1400m</span></div>
+      <div class="route-stat"><span class="label">下降</span><span class="val">~800m</span></div>
+      <div class="route-stat"><span class="label">耗时</span><span class="val">10-12h</span></div>
+      <div class="route-stat"><span class="label">营地</span><span class="val">西台附近 / 吉祥寺</span></div>
+      <p style="margin-top:8px;font-size:.85rem;color:var(--text-muted);">
+        强度最大的一天。佛母洞1680级台阶热身，南台(2489m)为五台最南端。金阁寺补水，狮子窝有补给。傍晚西台(2773m)可露营看日落。
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="day-badge day3">Day 3</span>
+      <h3>西台 → 中台 → 澡浴池 → 北台 → 鸿门岩</h3>
+      <div class="route-stat"><span class="label">距离</span><span class="val">~20km</span></div>
+      <div class="route-stat"><span class="label">爬升</span><span class="val">~600m</span></div>
+      <div class="route-stat"><span class="label">下降</span><span class="val">~700m</span></div>
+      <div class="route-stat"><span class="label">耗时</span><span class="val">8-10h</span></div>
+      <div class="route-stat"><span class="label">终点</span><span class="val">鸿门岩(2500m)</span></div>
+      <p style="margin-top:8px;font-size:.85rem;color:var(--text-muted);">
+        精华段。中台(2896m)规模最大，澡浴池有补给，北台(3061m)"华北屋脊"是整个行程最高点。最后回鸿门岩完成闭环。
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>⛺ 营地/挂单选项</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>位置</th><th>类型</th><th>条件</th><th>费用</th><th>备注</th></tr>
+        <tr><td>白云寺附近</td><td>露营</td><td>有平地、水源</td><td>免费</td><td>Day1推荐</td></tr>
+        <tr><td>佛母洞</td><td>挂单</td><td>通铺，简朴</td><td>~50元/人</td><td>备选</td></tr>
+        <tr><td>南台</td><td>挂单</td><td>通铺，有斋饭</td><td>~50元/人</td><td>风景好</td></tr>
+        <tr><td>金阁寺</td><td>露营/挂单</td><td>水源方便</td><td>免费/~50元</td><td>位置适中</td></tr>
+        <tr><td>狮子窝</td><td>挂单</td><td>条件较好，有热水</td><td>~80元/人</td><td>人气点</td></tr>
+        <tr><td>西台</td><td>挂单/露营</td><td>台顶，风大</td><td>~50元/人</td><td>Day2推荐</td></tr>
+        <tr><td>吉祥寺</td><td>挂单</td><td>条件好，有暖气</td><td>~100元/人</td><td>条件最好</td></tr>
+        <tr><td>澡浴池</td><td>挂单</td><td>条件好，热斋饭</td><td>~80元/人</td><td>中台-北台间</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 天气温度 ============ -->
+<section id="weather">
+  <h2><span class="icon">🌡</span> 天气与温度</h2>
+  <p class="desc">五台山六月（端午前后）属于初夏，但台顶海拔高，气候多变，一日可经历四季。<strong>按0°C准备保暖，按30°C准备防晒，按暴雨准备防雨。</strong></p>
+
+  <div class="temp-grid">
+    <div class="temp-card cold">
+      <div class="temp-label">台顶夜间</div>
+      <div class="temp-num">-2~5°C</div>
+      <div class="temp-label">体感可达 -5°C（风寒）</div>
+    </div>
+    <div class="temp-card mild">
+      <div class="temp-label">台顶白天</div>
+      <div class="temp-num">8~18°C</div>
+      <div class="temp-label">紫外线极强</div>
+    </div>
+    <div class="temp-card warm">
+      <div class="temp-label">山谷/山下</div>
+      <div class="temp-num">15~28°C</div>
+      <div class="temp-label">低海拔段</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px;">
+    <h3>⚠ 五台山特殊气候风险</h3>
+    <ul class="tip-list">
+      <li><strong>大风：</strong>台顶常年6-8级风，北台阵风可达10级。飘云2双交叉杆可抗，但扎营仍需避开风口。</li>
+      <li><strong>强对流：</strong>六月午后易发雷暴，台顶是雷击高发区。听到雷声立即下撤，远离登山杖和金属件。</li>
+      <li><strong>温差剧烈：</strong>单日温差可达25°C，必须采用洋葱式穿衣法。</li>
+      <li><strong>紫外线：</strong>海拔3000m紫外线是海平面的3倍，阴天也要防晒。</li>
+      <li><strong>低能见度：</strong>突降大雾能见度不足10米，务必携带离线地图+充电宝。</li>
+      <li><strong>端午天气参考：</strong>历年6月中旬五台山降水概率约30-40%，需防范极端天气。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>🧥 洋葱穿衣法</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>层级</th><th>功能</th><th>推荐单品</th><th>场景</th></tr>
+        <tr><td>内层</td><td>排汗速干</td><td>美利奴羊毛内衣 / 速干T恤</td><td>全程贴身</td></tr>
+        <tr><td>中层</td><td>保暖</td><td>Polartec抓绒衣 / 薄羽绒服</td><td>休息、台顶、早晚</td></tr>
+        <tr><td>外层</td><td>防风防雨</td><td>GTX冲锋衣</td><td>大风、降雨、台顶</td></tr>
+        <tr><td>备用层</td><td>极寒备用</td><td>厚羽绒服（营地穿）</td><td>夜间营地</td></tr>
+        <tr><td>下装</td><td>速干+防风</td><td>速干裤 + 冲锋裤（备）</td><td>全程</td></tr>
+      </table>
     </div>
   </div>
 </section>
@@ -707,35 +685,35 @@
   <div class="card">
     <h3>🎯 行前准备</h3>
     <ul class="tip-list">
-      <li><strong>提前查看天气：</strong>出发前3天密切关注五台山气象预报。如遇持续大雨或雷暴预警，果断推迟。推荐使用"Windy"App查看台顶风力预报。</li>
-      <li><strong>下载离线轨迹：</strong>两步路/六只脚App提前下载"五台山顺朝"轨迹。山区大部分路段无信号。</li>
-      <li><strong>体能储备：</strong>出发前一个月至少完成2次20km+负重徒步拉练，检验装备和体能。</li>
-      <li><strong>交通安排：</strong>提前联系包车到鸿门岩（从五台山火车站/台怀镇出发约1小时）。终点鸿门岩同样需要接驳。</li>
-      <li><strong>保险：</strong>购买含高海拔徒步的户外保险（推荐慧择/平安户外险），保额不低于30万。</li>
+      <li><strong>提前查看天气：</strong>出发前3天密切关注五台山气象。持续大雨或雷暴预警果断推迟。推荐Windy App查看台顶风力。</li>
+      <li><strong>下载离线轨迹：</strong>两步路/六只脚提前下载"五台山顺朝"轨迹。山区大部无信号。</li>
+      <li><strong>体能储备：</strong>出发前一个月至少完成2次20km+负重拉练，检验装备和体能。</li>
+      <li><strong>交通安排：</strong>提前联系包车到鸿门岩（五台山火车站出发约1h）。终点同样需要接驳。</li>
+      <li><strong>保险：</strong>购买含高海拔徒步的户外险，保额不低于30万。</li>
     </ul>
   </div>
 
   <div class="card">
     <h3>🚶 途中注意事项</h3>
     <ul class="tip-list">
-      <li><strong>高原反应：</strong>北台3061m可能引发轻度高反。症状：头痛、恶心、乏力。应对：放慢速度、多喝水、必要时下撤。提前备乙酰唑胺或红景天。</li>
-      <li><strong>雷击风险：</strong>五台山是雷暴高发区！听到雷声立即：①关手机 ②收登山杖远离身体 ③蹲低身体 ④远离孤立树木和台顶建筑 ⑤不要在山脊行走。</li>
-      <li><strong>迷路风险：</strong>大雾天能见度极低，偏离轨迹50米就可能迷路。务必：跟紧轨迹、队友保持在视线内、带指南针备用。</li>
-      <li><strong>野生动物：</strong>五台山有狐狸出没（尤其是被放生的），夜间把食物密封收好，不要投喂。</li>
-      <li><strong>寺庙礼仪：</strong>挂单时轻声细语、不浪费食物、随喜功德。进入佛殿脱帽摘墨镜。</li>
-      <li><strong>水源：</strong>寺庙水源一般可直接饮用，但不放心的带净水器。野外溪水必须净化后饮用。</li>
-      <li><strong>防晒：</strong>海拔3000m紫外线极强，即使阴天也要涂防晒+戴帽+墨镜。后颈和耳朵是容易漏掉的部位。</li>
+      <li><strong>高原反应：</strong>北台3061m可能引发轻度高反（头痛、恶心、乏力）。放慢速度、多喝水、必要时下撤。提前备乙酰唑胺或红景天。</li>
+      <li><strong>雷击风险：</strong>五台山是雷暴高发区！听到雷声立即：①关手机 ②登山杖远离身体 ③蹲低 ④远离孤立树木和台顶建筑 ⑤不在山脊行走。</li>
+      <li><strong>迷路风险：</strong>大雾天偏离轨迹50米就可能迷路。紧跟轨迹、队友保持视线内、带指南针备用。</li>
+      <li><strong>野生动物：</strong>有狐狸出没（放生的），夜间食物密封收好，不要投喂。</li>
+      <li><strong>寺庙礼仪：</strong>挂单时轻声细语、不浪费食物、随喜功德。进佛殿脱帽摘墨镜。</li>
+      <li><strong>水源：</strong>寺庙水源一般可直饮。野外溪水必须净化后饮用。</li>
+      <li><strong>防晒：</strong>海拔3000m紫外线极强，阴天也要涂防晒+戴帽+墨镜。后颈和耳朵容易漏掉。</li>
     </ul>
   </div>
 
   <div class="card">
     <h3>🏕 营地注意事项</h3>
     <ul class="tip-list">
-      <li><strong>选营地：</strong>避开风口！利用地形（大石头、矮墙、凹地）挡风。远离枯树（防雷击和倒树）。</li>
-      <li><strong>扎营：</strong>地钉全部打满！五台山夜间起风是常态，偷懒少打地钉的结果是帐篷被掀。</li>
-      <li><strong>风绳：</strong>必须拉风绳！尤其是迎风面的风绳，这是帐篷抗风的关键。</li>
-      <li><strong>物品收纳：</strong>所有物品放进帐篷内或背包内，鞋子用塑料袋包好放帐内。夜间露水重。</li>
-      <li><strong>防火：</strong>严禁在草甸上直接生火。用炉头做饭时远离帐篷和干草。</li>
+      <li><strong>选营地：</strong>避开风口！利用地形（大石头、矮墙、凹地）挡风。远离枯树。</li>
+      <li><strong>扎营：</strong>地钉全部打满！五台山夜间起风是常态，偷懒的结果是帐篷被掀。</li>
+      <li><strong>风绳：</strong>必须拉风绳！尤其是迎风面，这是帐篷抗风的关键。</li>
+      <li><strong>物品收纳：</strong>所有东西放帐篷/背包内，鞋子用塑料袋包好放帐内。夜间露水重。</li>
+      <li><strong>防火：</strong>严禁在草甸上直接生火。炉头做饭时远离帐篷和干草。</li>
       <li><strong>垃圾：</strong>所有垃圾带下山！包括纸巾、果皮（高原降解极慢）。</li>
     </ul>
   </div>
@@ -759,14 +737,14 @@
     <div class="table-wrap">
       <table>
         <tr><th>项目</th><th>明细</th><th>费用</th></tr>
-        <tr><td>帐篷</td><td>三峰出飘云2</td><td>¥798</td></tr>
-        <tr><td>睡袋×2</td><td>黑冰B700 ×2</td><td>¥1,698</td></tr>
-        <tr><td>交通</td><td>往返包车+火车票</td><td>¥800-1200</td></tr>
+        <tr><td>帐篷</td><td>三峰出 飘云2</td><td>¥798</td></tr>
+        <tr><td>睡袋 ×2</td><td>黑冰 B700 ×2</td><td>¥1,698</td></tr>
+        <tr><td>交通</td><td>往返包车+火车票</td><td>¥800-1,200</td></tr>
         <tr><td>食物</td><td>路餐+营地餐</td><td>¥300-400</td></tr>
-        <tr><td>挂单</td><td>寺庙住宿×2晚</td><td>¥0（露营）</td></tr>
-        <tr><td>保险</td><td>户外险×2人</td><td>¥60-100</td></tr>
+        <tr><td>挂单</td><td>寺庙住宿</td><td>¥0（露营）</td></tr>
+        <tr><td>保险</td><td>户外险 ×2人</td><td>¥60-100</td></tr>
         <tr><td>气罐+杂项</td><td>气罐、电池等</td><td>¥100-150</td></tr>
-        <tr style="font-weight:700;background:#fef9e7;"><td><strong>合计</strong></td><td></td><td><strong>约¥3,800 - 4,350</strong></td></tr>
+        <tr style="font-weight:700;background:#fef9e7;"><td><strong>合计</strong></td><td></td><td><strong>约 ¥3,800-4,350</strong></td></tr>
       </table>
     </div>
   </div>
@@ -774,13 +752,28 @@
 
 </div><!-- .container -->
 
-<footer style="text-align:center;padding:40px 20px;color:var(--text-muted);font-size:.85rem;">
+<footer style="text-align:center;padding:36px 20px;color:var(--text-muted);font-size:.82rem;">
   <p>祝朝台顺利，平安归来 ⛰️</p>
-  <p style="margin-top:4px;">五台山顺朝72km · 端午节重装攻略</p>
+  <p style="margin-top:2px;">五台山顺朝72km · 端午节两人重装攻略</p>
 </footer>
 
 <script>
-  // Sticky nav active state
+  // ===== CHECKBOX TOGGLE WITH LOCALSTORAGE =====
+  document.querySelectorAll('.checklist').forEach(ul => {
+    const group = ul.dataset.group || 'default';
+    ul.querySelectorAll('li').forEach((li, i) => {
+      const key = `wutai_check_${group}_${i}`;
+      // Restore state
+      if (localStorage.getItem(key) === '1') li.classList.add('checked');
+      // Click to toggle
+      li.addEventListener('click', () => {
+        li.classList.toggle('checked');
+        localStorage.setItem(key, li.classList.contains('checked') ? '1' : '0');
+      });
+    });
+  });
+
+  // ===== STICKY NAV ACTIVE STATE =====
   const sections = document.querySelectorAll('section[id]');
   const navLinks = document.querySelectorAll('nav a');
   const observer = new IntersectionObserver(entries => {
